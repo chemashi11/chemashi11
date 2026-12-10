@@ -1,16 +1,36 @@
-## Hi there 👋
 
-<!--
-**chemashi11/chemashi11** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi there, I'm Chedima! 👋
 
-Here are some ideas to get you started:
+🎓 AI Undergraduate at SLIIT
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm an Information Technology undergraduate specializing in Artificial Intelligence. I'm passionate about exploring AI, Machine Learning, and Software Development while building projects that solve real-world problems.
+
+## 🚀 About Me
+
+- 🎓 Studying Information Technology with a specialization in AI
+- 🤖 Interested in Artificial Intelligence and Machine Learning
+- 💻 Learning Python and developing my software engineering skills
+- 🌱 Always exploring new technologies and improving my knowledge
+- 🎯 Aspiring AI Engineer
+
+## 🛠️ Technologies & Tools
+
+- **Programming:** Python, Java, JavaScript
+- **Databases:** SQL, PostgreSQL
+- **AI/ML:** Machine Learning Fundamentals, Data Preprocessing, Exploratory Data Analysis (EDA)
+- **Tools:** Git, GitHub, VS Code, Jupyter Notebook
+
+## 📌 Featured Projects
+
+I'm working on projects to strengthen my skills in AI, Machine Learning, and Software Development.
+
+<!-- Add your project links here as you complete them -->
+
+## 📫 Connect With Me
+
+- 💼 LinkedIn: [Chedima Imashi](www.linkedin.com/in/chedima-imashi)
+- 🐙 GitHub: [Chedima Imashi](https://github.com/chemashi11)
+
+---
+
+⭐ Thanks for visiting my profile!
